@@ -2,7 +2,9 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>EduTech Campus — Diagrama Arquitectónico por piso</title>
+<meta name="description" content="Diagrama interactivo de la infraestructura de red física y lógica por pisos del Campus Central de EduTech Campus S.A. Muestra la distribución de switches, APs, cámaras, servidores y otros dispositivos." />
 <style>
   :root {
     --bg: #0f172a;
@@ -138,13 +140,13 @@
   }
   .floor-plan.p3 {
     grid-template-areas:
-      "direccion admin admin sala"
-      "direccion admin admin sala"
+      "admin admin admin sala"
+      "admin admin admin sala"
       "pasillo pasillo pasillo pasillo"
       "mantrap datacenter datacenter datacenter"
       "mantrap datacenter datacenter datacenter"
       "mantrap datacenter datacenter datacenter"
-      "banos banos hall hall";
+      "banos banos direccion hall";
     grid-template-columns: 1fr 1fr 1fr 1fr;
     grid-template-rows: 1fr 1fr 0.35fr 1fr 1fr 1fr 0.6fr;
   }
@@ -375,17 +377,19 @@
         <div class="room-name">Entrada / Lobby</div>
         <div class="room-meta">Acceso público</div>
         <div class="devices">
-          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev bio"><svg><use href="#i-bio"/></svg>Torno + huella</span>
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Signage</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP</span>
         </div>
       </div>
 
       <div class="room" style="grid-area: recepcion;">
         <div class="room-name">Recepción</div>
-        <div class="room-meta">Personal admin</div>
+        <div class="room-meta">Acceso · Mostrador</div>
         <div class="devices">
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-PB-3 PoE+ 24p</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-PB-1</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>PC recep.</span>
           <span class="dev phone"><svg><use href="#i-phone"/></svg>VoIP</span>
           <span class="dev print"><svg><use href="#i-print"/></svg>Impr.</span>
@@ -397,9 +401,9 @@
         <div class="room-name">SUM (Salón de Usos Múltiples)</div>
         <div class="room-meta">Eventos · ~120 personas</div>
         <div class="devices">
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>APs x2</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-PB-2</span>
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Display 4K</span>
-          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Control AV</span>
         </div>
       </div>
@@ -408,7 +412,6 @@
         <div class="room-name">Hall central / Pasillos</div>
         <div class="devices">
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x3</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP</span>
         </div>
       </div>
 
@@ -416,9 +419,9 @@
         <div class="room-name">Biblioteca</div>
         <div class="room-meta">Consulta · 30 puestos</div>
         <div class="devices">
-          <span class="dev pc"><svg><use href="#i-pc"/></svg>PCs x10 (consulta)</span>
+          <span class="dev pc"><svg><use href="#i-pc"/></svg>PCs consulta</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>PC bibliotec.</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>APs x2</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-PB-3</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Lector RFID</span>
           <span class="dev bio"><svg><use href="#i-bio"/></svg>Control acceso</span>
@@ -430,7 +433,9 @@
         <div class="room-name">Aula Magna</div>
         <div class="room-meta">Auditorio · ~200 butacas</div>
         <div class="devices">
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>APs x3</span>
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-PB-4 PoE+ 24p</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-PB-4</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-PB-5</span>
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Proyector + pantalla</span>
           <span class="dev phone"><svg><use href="#i-phone"/></svg>Codec VC</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám PTZ x2</span>
@@ -443,7 +448,9 @@
         <div class="room-name">IDF-PB</div>
         <div class="room-meta">Cuarto técnico</div>
         <div class="devices">
-          <span class="dev"><svg><use href="#i-sw"/></svg>SW Acc PoE+ 48p</span>
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-PB-1 PoE+ 24p</span>
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-PB-2 PoE+ 24p</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
           <span class="dev"><svg><use href="#i-sw"/></svg>Uplink 10G ↑ Core</span>
         </div>
       </div>
@@ -511,11 +518,12 @@
     <div class="floor-plan p1">
 
       <div class="room" style="grid-area: aulaT1;">
-        <div class="room-name">Aula T1</div>
-        <div class="room-meta">~30 alumnos</div>
+        <div class="room-name">Aula T1 (con SW)</div>
+        <div class="room-meta">~30 alumnos · Switch local</div>
         <div class="devices">
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-P1-3 PoE+ 24p</span>
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Proyector</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P1-1</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>PC docente</span>
         </div>
@@ -525,7 +533,6 @@
         <div class="room-meta">~30 alumnos</div>
         <div class="devices">
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Proyector</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>PC docente</span>
         </div>
@@ -535,7 +542,7 @@
         <div class="room-meta">~30 alumnos</div>
         <div class="devices">
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Proyector</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P1-2</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>PC docente</span>
         </div>
@@ -545,7 +552,6 @@
         <div class="room-meta">~30 alumnos</div>
         <div class="devices">
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Proyector</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>PC docente</span>
         </div>
@@ -555,8 +561,6 @@
         <div class="room-name">Pasillo central</div>
         <div class="devices">
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x3</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP x2</span>
-          <span class="dev print"><svg><use href="#i-print"/></svg>Impr. compartida</span>
         </div>
       </div>
 
@@ -566,7 +570,7 @@
         <div class="devices">
           <span class="dev pc"><svg><use href="#i-pc"/></svg>PCs x30 (5 filas)</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>PC docente + KVM</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>APs x2</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P1-3</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Proyector + pizarra</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Equipos red lab</span>
@@ -576,11 +580,12 @@
 
       <div class="room" style="grid-area: labB;">
         <div class="room-name">Laboratorio de Informática B</div>
-        <div class="room-meta">Alta densidad · 30 PCs</div>
+        <div class="room-meta">Alta densidad · 30 PCs · Switch local</div>
         <div class="devices">
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-P1-4 PoE+ 48p</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>PCs x30 (5 filas)</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>PC docente + KVM</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>APs x2</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P1-4</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Proyector + pizarra</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Equipos red lab</span>
@@ -592,10 +597,13 @@
         <div class="room-name">IDF-P1</div>
         <div class="room-meta">Cuarto técnico</div>
         <div class="devices">
-          <span class="dev"><svg><use href="#i-sw"/></svg>SW Acc PoE+ 48p x2</span>
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-P1-1 PoE+ 48p</span>
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-P1-2 PoE+ 48p</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev"><svg><use href="#i-sw"/></svg>Uplink 10G ↑ Core</span>
         </div>
       </div>
+
       <div class="room banos" style="grid-area: banos;">
         <div class="room-name">Baños</div>
         <div class="devices">
@@ -605,7 +613,8 @@
       <div class="room hall" style="grid-area: hall;">
         <div class="room-name">Hall ascensores / escalera</div>
         <div class="devices">
-          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P1-5</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x4</span>
           <span class="dev bio"><svg><use href="#i-bio"/></svg>Lector huella</span>
         </div>
       </div>
@@ -626,7 +635,7 @@
       <div class="info-row"><span class="k">Dispositivos aprox.</span><span class="v">120 (mayor densidad)</span></div>
       <div class="info-row"><span class="k">Densidad usuarios</span><span class="v">~150 simultáneos</span></div>
       <div class="info-row"><span class="k">IDF</span><span class="v">IDF-P1 (cuarto técnico)</span></div>
-      <div class="info-row"><span class="k">Switches de acceso</span><span class="v">4 (2 aulas + 2 labs)</span></div>
+      <div class="info-row"><span class="k">Switches de acceso</span><span class="v">4 (2 en IDF + 2 distribuidos en aulas)</span></div>
       <div class="info-row"><span class="k">Uplink al Core</span><span class="v">10G fibra (vertical)</span></div>
     </div>
     <div class="card">
@@ -657,12 +666,13 @@
     <div class="floor-plan p2">
 
       <div class="room" style="grid-area: labMM;">
-        <div class="room-name">Laboratorio Multimedia</div>
-        <div class="room-meta">Edición / Postproducción</div>
+        <div class="room-name">Laboratorio Multimedia (con SW)</div>
+        <div class="room-meta">Edición / Postproducción · Switch local</div>
         <div class="devices">
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-P2-3 PoE+ 24p</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>WS edición x15</span>
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Monitores ref. x15</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P2-1</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Tablas digitalización</span>
           <span class="dev bio"><svg><use href="#i-bio"/></svg>Huella ingreso</span>
@@ -673,11 +683,12 @@
         <div class="room-name">Estudio de grabación</div>
         <div class="room-meta">Acústicamente aislado</div>
         <div class="devices">
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P2-2</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>WS captura</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Mics/preamps</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Mixer digital</span>
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Monitores</span>
-          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám interna</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
         </div>
       </div>
 
@@ -685,6 +696,8 @@
         <div class="room-name">Sala de control técnico</div>
         <div class="room-meta">Operación AV</div>
         <div class="devices">
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P2-3</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>WS control</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Switcher video</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Patch panel AV</span>
@@ -695,19 +708,19 @@
       <div class="room pasillo" style="grid-area: pasillo;">
         <div class="room-name">Pasillo / circulación</div>
         <div class="devices">
-          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
         </div>
       </div>
 
       <div class="room" style="grid-area: videoconf;">
-        <div class="room-name">Sala de Videoconferencia</div>
-        <div class="room-meta">Clases híbridas en vivo</div>
+        <div class="room-name">Sala de Videoconferencia (con SW)</div>
+        <div class="room-meta">Clases híbridas en vivo · Switch local</div>
         <div class="devices">
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-P2-4 PoE+ 24p</span>
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Display 4K x2</span>
           <span class="dev phone"><svg><use href="#i-phone"/></svg>Codec VC</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>APs x2</span>
-          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám PTZ x2</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P2-4</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Mics ambiente</span>
           <span class="dev pc"><svg><use href="#i-pc"/></svg>PC moderador</span>
         </div>
@@ -716,6 +729,7 @@
       <div class="room deposito" style="grid-area: deposito;">
         <div class="room-name">Depósito AV</div>
         <div class="devices">
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P2-5</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev bio"><svg><use href="#i-bio"/></svg>Huella</span>
         </div>
@@ -725,7 +739,9 @@
         <div class="room-name">IDF-P2</div>
         <div class="room-meta">Cuarto técnico</div>
         <div class="devices">
-          <span class="dev"><svg><use href="#i-sw"/></svg>SW Acc PoE+ 48p</span>
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-P2-1 PoE+ 48p</span>
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-P2-2 PoE+ 48p</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
           <span class="dev"><svg><use href="#i-sw"/></svg>Uplink 10G ↑ Core</span>
         </div>
       </div>
@@ -733,7 +749,7 @@
       <div class="room banos" style="grid-area: banos;">
         <div class="room-name">Baños / Hall ascensores</div>
         <div class="devices">
-          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
           <span class="dev bio"><svg><use href="#i-bio"/></svg>Lector huella</span>
         </div>
       </div>
@@ -783,29 +799,31 @@
     <div class="frente-label">─── Frente del edificio ───</div>
     <div class="floor-plan p3">
 
-      <div class="room" style="grid-area: direccion;">
-        <div class="room-name">Dirección</div>
-        <div class="room-meta">Acceso restringido</div>
+      <div class="room" style="grid-area: admin;">
+        <div class="room-name">Administración (con SW)</div>
+        <div class="room-meta">~12 puestos · Switch local</div>
         <div class="devices">
-          <span class="dev pc"><svg><use href="#i-pc"/></svg>PC director</span>
-          <span class="dev pc"><svg><use href="#i-pc"/></svg>PC asistente</span>
-          <span class="dev phone"><svg><use href="#i-phone"/></svg>VoIP</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP</span>
-          <span class="dev print"><svg><use href="#i-print"/></svg>Impr.</span>
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-P3-4 PoE+ 24p</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P3-1</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P3-2</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
+          <span class="dev pc"><svg><use href="#i-pc"/></svg>PCs x12</span>
+          <span class="dev print"><svg><use href="#i-print"/></svg>Multifunción</span>
           <span class="dev bio"><svg><use href="#i-bio"/></svg>Huella</span>
-          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám pasillo</span>
         </div>
       </div>
 
-      <div class="room" style="grid-area: admin;">
-        <div class="room-name">Administración</div>
-        <div class="room-meta">~10 puestos</div>
+      <div class="room" style="grid-area: direccion;">
+        <div class="room-name">Dirección (con SW)</div>
+        <div class="room-meta">Acceso restringido · Switch local</div>
         <div class="devices">
-          <span class="dev pc"><svg><use href="#i-pc"/></svg>PCs x10</span>
-          <span class="dev phone"><svg><use href="#i-phone"/></svg>VoIP x10</span>
-          <span class="dev print"><svg><use href="#i-print"/></svg>Multifunción</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP x2</span>
+          <span class="dev"><svg><use href="#i-sw"/></svg>SW-P3-3 PoE+ 24p</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P3-5</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
+          <span class="dev pc"><svg><use href="#i-pc"/></svg>PC director</span>
+          <span class="dev pc"><svg><use href="#i-pc"/></svg>PC asistente</span>
+          <span class="dev phone"><svg><use href="#i-phone"/></svg>VoIP</span>
+          <span class="dev print"><svg><use href="#i-print"/></svg>Impr.</span>
           <span class="dev bio"><svg><use href="#i-bio"/></svg>Huella</span>
         </div>
       </div>
@@ -816,15 +834,15 @@
         <div class="devices">
           <span class="dev disp"><svg><use href="#i-disp"/></svg>Display 4K</span>
           <span class="dev phone"><svg><use href="#i-phone"/></svg>Codec VC</span>
-          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP</span>
-          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám</span>
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P3-3</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x3</span>
         </div>
       </div>
 
       <div class="room pasillo" style="grid-area: pasillo;">
         <div class="room-name">Pasillo administrativo</div>
         <div class="devices">
-          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x3</span>
           <span class="dev bio"><svg><use href="#i-bio"/></svg>Huella</span>
         </div>
       </div>
@@ -843,7 +861,7 @@
         <div class="room-meta">Sala restringida · Acceso doble huella · Cámaras internas</div>
         <div class="devices">
           <span class="dev srv"><svg><use href="#i-fw"/></svg>FortiGate CABA (FW+VPN+SD-WAN)</span>
-          <span class="dev srv"><svg><use href="#i-sw"/></svg>Core Switches L3 x2 (Stack/MLAG)</span>
+          <span class="dev srv"><svg><use href="#i-sw"/></svg>SW-CORE-1 + SW-CORE-2 (Stack MLAG)</span>
           <span class="dev srv"><svg><use href="#i-sw"/></svg>SW-DC-ToR x2 (HA)</span>
           <span class="dev srv"><svg><use href="#i-srv"/></svg>Servidores AD/DNS/DHCP</span>
           <span class="dev srv"><svg><use href="#i-srv"/></svg>File Server + Backup</span>
@@ -854,7 +872,7 @@
           <span class="dev srv"><svg><use href="#i-srv"/></svg>Monitoreo (Zabbix/PRTG)</span>
           <span class="dev srv"><svg><use href="#i-srv"/></svg>UPS A+B</span>
           <span class="dev srv"><svg><use href="#i-srv"/></svg>Aire AC redundante</span>
-          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám internas x2</span>
+          <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám internas x3</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Sensor T° + humedad</span>
           <span class="dev iot"><svg><use href="#i-iot"/></svg>Detector humo/agua</span>
         </div>
@@ -870,6 +888,7 @@
       <div class="room hall" style="grid-area: hall;">
         <div class="room-name">Hall ascensores / escalera</div>
         <div class="devices">
+          <span class="dev ap"><svg><use href="#i-ap"/></svg>AP-P3-4</span>
           <span class="dev cam"><svg><use href="#i-cam"/></svg>Cám x2</span>
           <span class="dev bio"><svg><use href="#i-bio"/></svg>Huella acceso piso</span>
         </div>

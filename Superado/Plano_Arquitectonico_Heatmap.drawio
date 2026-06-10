@@ -361,6 +361,19 @@
         <mxCell id="pb-lbl-salida" parent="1" style="text;html=1;align=center;fontSize=11;fontFamily=Georgia;fontColor=#6b7280;" value="&lt;i&gt;SAL. EMERG.&lt;/i&gt;" vertex="1">
           <mxGeometry height="18" width="190" x="906" y="730" as="geometry" />
         </mxCell>
+        <!-- SWITCHES en IDF-PB -->
+        <mxCell id="pb-sw1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-PB-1" vertex="1">
+          <mxGeometry height="18" width="50" x="410" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="pb-sw2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-PB-2" vertex="1">
+          <mxGeometry height="18" width="50" x="465" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="pb-sw3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-PB-3" vertex="1">
+          <mxGeometry height="18" width="50" x="150" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="pb-sw4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor:#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-PB-4" vertex="1">
+          <mxGeometry height="18" width="50" x="850" y="520" as="geometry" />
+        </mxCell>
 
         <!-- ##############  HEATMAP WiFi 5 GHz · PB  ############## -->
 
@@ -470,9 +483,11 @@
         <mxCell id="hm-pb-leg-bg" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#1f2937;strokeWidth=1;" vertex="1" parent="1">
           <mxGeometry x="70" y="815" width="1170" height="70" as="geometry"/>
         </mxCell>
-        <mxCell id="hm-pb-leg-title" value="<b>HEATMAP WiFi 5 GHz · PLANTA BAJA</b> &#160;·&#160; 6 APs Aruba Instant On (4×AP22 + 2×AP25) &#160;·&#160; Canales asignados: 36, 52, 100, 116, 149, 132" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontFamily=Georgia;fontColor=#1f2937;" vertex="1" parent="1">
+
+        <mxCell id="hm-pb-leg-title" value="&lt;b&gt;HEATMAP WiFi 5 GHz · PLANTA BAJA&lt;/b&gt; &#160;·&#160; 6 APs Aruba Instant On (4×AP22 + 2×AP25) &#160;·&#160; Canales asignados: 36, 52, 100, 116, 149, 132" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontFamily=Georgia;fontColor=#1f2937;" vertex="1" parent="1">
           <mxGeometry x="80" y="820" width="1150" height="20" as="geometry"/>
         </mxCell>
+        
         <mxCell id="hm-pb-leg-g" value="" style="rounded=0;fillColor=#22c55e;strokeColor=#16a34a;opacity=50;" vertex="1" parent="1">
           <mxGeometry x="80" y="852" width="20" height="20" as="geometry"/>
         </mxCell>
@@ -838,6 +853,19 @@
           <mxGeometry x="906" y="740" width="190" height="18" as="geometry" />
         </mxCell>
         <!-- Compass -->
+        <!-- SWITCHES en IDF-P1 y distribuidos -->
+        <mxCell id="p1-sw1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-P1-1" vertex="1">
+          <mxGeometry height="18" width="50" x="410" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-sw2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-P1-2" vertex="1">
+          <mxGeometry height="18" width="50" x="465" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-sw3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-P1-3" vertex="1">
+          <mxGeometry height="18" width="50" x="150" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-sw4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-P1-4" vertex="1">
+          <mxGeometry height="18" width="50" x="850" y="560" as="geometry" />
+        </mxCell>
 
         <!-- ##############  HEATMAP WiFi 5 GHz · P1  ############## -->
 
@@ -947,9 +975,11 @@
         <mxCell id="hm-p1-leg-bg" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#1f2937;strokeWidth=1;" vertex="1" parent="1">
           <mxGeometry x="70" y="815" width="1170" height="70" as="geometry"/>
         </mxCell>
-        <mxCell id="hm-p1-leg-title" value="<b>HEATMAP WiFi 5 GHz · 1° PISO</b> &#160;·&#160; 6 APs Aruba Instant On (4×AP22 + 2×AP25) &#160;·&#160; Canales asignados: 36, 52, 100, 116, 132, 149" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontFamily=Georgia;fontColor=#1f2937;" vertex="1" parent="1">
+
+        <mxCell id="hm-p1-leg-title" value="&lt;b&gt;HEATMAP WiFi 5 GHz · 1° PISO&lt;/b&gt; &#160;·&#160; 6 APs Aruba Instant On (4×AP22 + 2×AP25) &#160;·&#160; Canales asignados: 36, 52, 100, 116, 132, 149" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontFamily=Georgia;fontColor=#1f2937;" vertex="1" parent="1">
           <mxGeometry x="80" y="820" width="1150" height="20" as="geometry"/>
         </mxCell>
+
         <mxCell id="hm-p1-leg-g" value="" style="rounded=0;fillColor=#22c55e;strokeColor=#16a34a;opacity=50;" vertex="1" parent="1">
           <mxGeometry x="80" y="852" width="20" height="20" as="geometry"/>
         </mxCell>
@@ -1342,6 +1372,19 @@
         <mxCell id="p2-lbl-mant" value="&lt;i&gt;MANTENIMIENTO&lt;/i&gt;" style="text;html=1;align=center;fontSize=11;fontFamily=Georgia;fontColor=#6b7280;" vertex="1" parent="1">
           <mxGeometry x="906" y="740" width="190" height="18" as="geometry" />
         </mxCell>
+        <!-- SWITCHES en IDF-P2 y distribuidos -->
+        <mxCell id="p2-sw1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-P2-1" vertex="1">
+          <mxGeometry height="18" width="50" x="410" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-sw2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-P2-2" vertex="1">
+          <mxGeometry height="18" width="50" x="465" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-sw3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-P2-3" vertex="1">
+          <mxGeometry height="18" width="50" x="150" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-sw4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-P2-4" vertex="1">
+          <mxGeometry height="18" width="50" x="850" y="600" as="geometry" />
+        </mxCell>
         <!-- Compass -->
 
         <!-- ##############  HEATMAP WiFi 5 GHz · P2  ############## -->
@@ -1435,7 +1478,7 @@
         <mxCell id="hm-p2-leg-bg" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#1f2937;strokeWidth=1;" vertex="1" parent="1">
           <mxGeometry x="70" y="815" width="1170" height="70" as="geometry"/>
         </mxCell>
-        <mxCell id="hm-p2-leg-title" value="<b>HEATMAP WiFi 5 GHz · 2° PISO</b> &#160;·&#160; 5 APs Aruba Instant On (3×AP22 + 2×AP25) &#160;·&#160; Canales asignados: 36, 52, 100, 116, 132" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontFamily=Georgia;fontColor=#1f2937;" vertex="1" parent="1">
+        <mxCell id="hm-p2-leg-title" value="&lt;b&gt;HEATMAP WiFi 5 GHz · 2° PISO&lt;/b&gt; &#160;·&#160; 5 APs Aruba Instant On (3×AP22 + 2×AP25) &#160;·&#160; Canales asignados: 36, 52, 100, 116, 132" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontFamily=Georgia;fontColor=#1f2937;" vertex="1" parent="1">
           <mxGeometry x="80" y="820" width="1150" height="20" as="geometry"/>
         </mxCell>
         <mxCell id="hm-p2-leg-g" value="" style="rounded=0;fillColor=#22c55e;strokeColor=#16a34a;opacity=50;" vertex="1" parent="1">
@@ -1801,6 +1844,19 @@
         <mxCell id="p3-lbl-archivo" value="&lt;i&gt;ARCHIVO&lt;/i&gt;" style="text;html=1;align=center;fontSize=11;fontFamily=Georgia;fontColor=#6b7280;" vertex="1" parent="1">
           <mxGeometry x="706" y="780" width="390" height="14" as="geometry" />
         </mxCell>
+        <!-- SWITCHES CORE en MDF-Datacenter-P3 y distribuidos -->
+        <mxCell id="p3-sw-core1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-CORE-1" vertex="1">
+          <mxGeometry height="18" width="60" x="750" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-sw-core2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-CORE-2" vertex="1">
+          <mxGeometry height="18" width="60" x="750" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-sw3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-P3-3" vertex="1">
+          <mxGeometry height="18" width="50" x="150" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-sw4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3b82f6;strokeColor=#1e40af;strokeWidth=1;fontSize=8;fontStyle=1;fontFamily=Georgia;fontColor=#ffffff;" value="SW-P3-4" vertex="1">
+          <mxGeometry height="18" width="50" x="450" y="300" as="geometry" />
+        </mxCell>
         <!-- Compass -->
 
         <!-- ##############  HEATMAP WiFi 5 GHz · P3  ############## -->
@@ -1894,7 +1950,7 @@
         <mxCell id="hm-p3-leg-bg" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#1f2937;strokeWidth=1;" vertex="1" parent="1">
           <mxGeometry x="70" y="815" width="1170" height="70" as="geometry"/>
         </mxCell>
-        <mxCell id="hm-p3-leg-title" value="<b>HEATMAP WiFi 5 GHz · 3° PISO · DATACENTER SIN WiFi (zona segura)</b> &#160;·&#160; 5 APs Aruba Instant On (5×AP22 + 0×AP25) &#160;·&#160; Canales asignados: 36, 52, 100, 116, 132" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontFamily=Georgia;fontColor=#1f2937;" vertex="1" parent="1">
+        <mxCell id="hm-p3-leg-title" value="&lt;b&gt;HEATMAP WiFi 5 GHz · 3° PISO · DATACENTER SIN WiFi (zona segura)&lt;/b&gt; &#160;·&#160; 5 APs Aruba Instant On (5×AP22 + 0×AP25) &#160;·&#160; Canales asignados: 36, 52, 100, 116, 132" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontFamily=Georgia;fontColor=#1f2937;" vertex="1" parent="1">
           <mxGeometry x="80" y="820" width="1150" height="20" as="geometry"/>
         </mxCell>
         <mxCell id="hm-p3-leg-g" value="" style="rounded=0;fillColor=#22c55e;strokeColor=#16a34a;opacity=50;" vertex="1" parent="1">
